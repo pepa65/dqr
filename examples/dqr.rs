@@ -136,8 +136,8 @@ fn run_tests(opts: &Opts, args: &[String]) -> i32 {
 fn dump_cells(code: &Code) {
 	let code = *code;
 	print!("- {} cells, corners:", code.size);
-	for u in 0..4 {
-		print!(" ({},{})", code.corners[u].x, code.corners[u].y);
+	for c in &code.corners {
+		print!(" ({},{})", c.x, c.y);
 	}
 	println!();
 	for _ in 0..code.size + 2 {
